@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-02T11:16:44.123Z",
-  "today": "2026-12-02",
-  "offers": 2438,
-  "duplicates": 28,
+  "generatedAt": "2026-12-03T15:17:31.499Z",
+  "today": "2026-12-03",
+  "offers": 2468,
+  "duplicates": 29,
   "sources": {
-    "amana": 134,
+    "amana": 133,
     "boc": 87,
     "combank": 71,
-    "hnb": 991,
-    "ndb": 121,
-    "ntb": 276,
+    "hnb": 990,
+    "ndb": 150,
+    "ntb": 275,
     "panasia": 32,
-    "peoples": 343,
+    "peoples": 346,
     "sampath": 120,
-    "seylan": 239,
+    "seylan": 240,
     "union": 24
   }
 }
