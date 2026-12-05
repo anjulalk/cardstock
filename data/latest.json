@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T08:23:57.922Z",
+  "generatedAt": "2026-12-05T20:51:58.133Z",
   "today": "2026-12-05",
-  "offers": 2510,
-  "duplicates": 28,
+  "offers": 2513,
+  "duplicates": 25,
   "sources": {
     "amana": 136,
     "boc": 87,
     "combank": 71,
-    "hnb": 991,
+    "hnb": 994,
     "ndb": 166,
     "ntb": 297,
     "panasia": 32,
