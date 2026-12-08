@@ -1,0 +1,153 @@
+the pipeline failed on 2026-12-08 23:51Z at f05ce23
+
+> sync
+> npm run sync --workspace @cardstock/worker
+
+
+> @cardstock/worker@0.0.0 sync
+> node src/sync.ts
+
+[amana] the page holds 124 offers
+[amana] 124 offers in 4287ms
+[boc] attempt 1 failed: 403 Forbidden for https://www.boc.lk/personal-banking/card-offers :: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META
+[boc] refused directly, retrying through the relay
+[boc] the relay answered for www.boc.lk
+[boc] the page holds 68 offers
+[boc] skipped this run: boc: lost 46 of 87 offers (53%), the limit is 25%
+[combank] attempt 1 failed: 403 Forbidden for https://www.combank.lk/rewards-promotions :: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META
+[combank] refused directly, retrying through the relay
+[combank] attempt 1 failed: 403 Forbidden for https://www-combank-lk.translate.goog/rewards-promotions?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="auto"
+[combank] unavailable this run: 403 Forbidden for https://www-combank-lk.translate.goog/rewards-promotions?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR
+[dfcc] the browser runner has no fetcher for this source yet, skipping
+[hnb] GET https://venus.hnb.lk/api/get_all_web_card_promos?page=1&limit=999
+[hnb] web feed reports 1331 promotions
+[hnb] GET https://venus.hnb.lk/api/get_all_pcard_promotions
+[hnb] premium feed reports 20 promotions
+[hnb] 1019 offers in 5906ms
+[ndb] skipped 3 card(s) with no placeable period
+[ndb] the page holds 172 offers
+[ndb] 172 offers in 3740ms
+[ntb] attempt 1 failed: 403 Forbidden for https://www.nationstrust.com/promotions :: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML><HEAD><META
+[ntb] refused directly, retrying through the relay
+[ntb] the relay answered for www.nationstrust.com
+[ntb] skipped 58 card(s) with no period
+[ntb] the page holds 293 offers
+[ntb] 293 offers in 6092ms
+[panasia] skipped 4 card(s) with no placeable period
+[panasia] the rendered page holds 165 offers
+[panasia] skipped this run: panasia: lost 13 of 32 offers (41%), the limit is 35%
+[peoples] supermarkets page 1: +8 (total 8)
+[peoples] attempt 1 failed: 404 Not Found for https://www.peoplesbank.lk/promotion-category/supermarkets/page/2/ :: <!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, i
+[peoples] restaurants page 1: +64 (total 72)
+[peoples] online page 1: +66 (total 138)
+[peoples] electronics page 1: +26 (total 164)
+[peoples] jewellery page 1: +14 (total 178)
+[peoples] wellness page 1: +4 (total 182)
+[peoples] attempt 1 failed: 404 Not Found for https://www.peoplesbank.lk/promotion-category/wellness/page/2/ :: <!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, i
+[peoples] travel page 1: +4 (total 186)
+[peoples] attempt 1 failed: 404 Not Found for https://www.peoplesbank.lk/promotion-category/travel/page/2/ :: <!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, i
+[peoples] auto page 1: +6 (total 192)
+[peoples] attempt 1 failed: 404 Not Found for https://www.peoplesbank.lk/promotion-category/auto-mobile/page/2/ :: <!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, i
+[peoples] leisure page 1: +155 (total 347)
+[peoples] attempt 1 failed: 404 Not Found for https://www.peoplesbank.lk/promotion-category/kegalle-promotion/ :: <!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, i
+[peoples] kegalle answered 404, skipping it
+[peoples] skipped 3 card(s) with no period
+[peoples] visa page 1: +2 (total 349)
+[peoples] attempt 1 failed: 404 Not Found for https://www.peoplesbank.lk/promotion-category/visa/page/2/ :: <!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, i
+[peoples] 349 offers in 174507ms
+[sampath] skipped 6 row(s) with no end date
+[sampath] the api returns 171 promotions
+[sampath] skipped this run: sampath: lost 75 of 120 offers (63%), the limit is 25%
+[seylan] page 1: +6 (total 6)
+[seylan] page 2: +6 (total 12)
+[seylan] page 3: +6 (total 18)
+[seylan] page 4: +6 (total 24)
+[seylan] page 5: +6 (total 30)
+[seylan] page 6: +6 (total 36)
+[seylan] page 7: +6 (total 42)
+[seylan] page 8: +6 (total 48)
+[seylan] page 9: +6 (total 54)
+[seylan] page 10: +6 (total 60)
+[seylan] page 11: +6 (total 66)
+[seylan] page 12: +6 (total 72)
+[seylan] page 13: +6 (total 78)
+[seylan] page 14: +6 (total 84)
+[seylan] page 15: +5 (total 89)
+[seylan] page 16: +6 (total 95)
+[seylan] page 17: +6 (total 101)
+[seylan] page 18: +6 (total 107)
+[seylan] page 19: +6 (total 113)
+[seylan] page 20: +6 (total 119)
+[seylan] page 21: +6 (total 125)
+[seylan] page 22: +6 (total 131)
+[seylan] page 23: +6 (total 137)
+[seylan] page 24: +6 (total 143)
+[seylan] page 25: +6 (total 149)
+[seylan] page 26: +6 (total 155)
+[seylan] page 27: +6 (total 161)
+[seylan] page 28: +6 (total 167)
+[seylan] page 29: +6 (total 173)
+[seylan] page 30: +6 (total 179)
+[seylan] page 31: +6 (total 185)
+[seylan] page 32: +6 (total 191)
+[seylan] page 33: +6 (total 197)
+[seylan] page 34: +6 (total 203)
+[seylan] page 35: +6 (total 209)
+[seylan] page 36: +6 (total 215)
+[seylan] page 37: +6 (total 221)
+[seylan] page 38: +6 (total 227)
+[seylan] page 39: +6 (total 233)
+[seylan] page 40: +6 (total 239)
+[seylan] 239 offers in 123320ms
+[union] the rendered page holds 24 offers
+[union] 24 offers in 16117ms
+
+wrote 2503 offers (2429 active, 0 unconfirmed), dropped 27 duplicate id(s)
+kept 310 offers from sources that sat this run out
+
+> chunk
+> npm run chunk --workspace @cardstock/worker
+
+
+> @cardstock/worker@0.0.0 chunk
+> node src/chunk.ts
+
+chunks: 2357 offers across 10 months and 83 bank-months, 1673 KB total, version 8905763bfe
+  2026-09: sampath 188.6KB, seylan 9.6KB, hnb 7.1KB, amana 5.8KB, ntb 0.5KB
+  2026-10: sampath 255.6KB, seylan 24.4KB, hnb 12.9KB, amana 7.3KB, combank 4.9KB, ntb 1.4KB, union 1.3KB, ndb 1.1KB
+  2026-11: sampath 150.7KB, hnb 48.6KB, seylan 36.1KB, ntb 15.9KB, amana 12.5KB, peoples 4.3KB, ndb 2.6KB, union 2.2KB
+  2026-12: hnb 274.8KB, sampath 106.3KB, peoples 92.8KB, ntb 60.4KB, seylan 54.6KB, amana 44.4KB, ndb 41.0KB, boc 13.5KB, combank 10.4KB, panasia 5.7KB, union 4.4KB
+  2027-01: sampath 13.0KB, peoples 11.1KB, hnb 10.8KB, ndb 6.6KB, amana 6.4KB, seylan 5.1KB, ntb 2.9KB, combank 0.9KB, boc 0.6KB
+  2027-02: sampath 10.7KB, hnb 7.2KB, peoples 7.1KB, ndb 4.7KB, amana 4.0KB, seylan 3.4KB, ntb 1.3KB, combank 0.9KB, boc 0.6KB
+  2027-03: hnb 7.1KB, peoples 6.4KB, ndb 4.9KB, amana 4.0KB, sampath 3.6KB, seylan 3.5KB, ntb 1.1KB, combank 0.9KB, boc 0.6KB
+  2027-04: peoples 6.1KB, ndb 4.8KB, hnb 3.8KB, amana 3.7KB, sampath 3.6KB, seylan 2.9KB, combank 0.5KB, ntb 0.5KB
+  2027-05: hnb 1.5KB, sampath 1.5KB, seylan 1.4KB, amana 1.2KB, peoples 0.7KB, ndb 0.7KB, combank 0.6KB, ntb 0.5KB
+  2027-06: hnb 1.5KB, sampath 1.5KB, amana 1.2KB, seylan 1.0KB, peoples 0.7KB, ndb 0.7KB, combank 0.5KB, ntb 0.5KB
