@@ -1,89 +1,6 @@
 [
   {
     "source": "seylan",
-    "at": "2026-12-16T06:06:52.529Z",
-    "offers": 0,
-    "ms": 2400,
-    "ok": false,
-    "error": "no offers"
-  },
-  {
-    "source": "union",
-    "at": "2026-12-16T06:06:52.529Z",
-    "offers": 24,
-    "ms": 15535,
-    "ok": true
-  },
-  {
-    "source": "amana",
-    "at": "2026-12-16T21:22:40.602Z",
-    "offers": 115,
-    "ms": 3905,
-    "ok": true
-  },
-  {
-    "source": "boc",
-    "at": "2026-12-16T21:22:40.602Z",
-    "offers": 0,
-    "ms": 5964,
-    "ok": false,
-    "error": "boc: lost 47 of 87 offers (54%), the limit is 25%"
-  },
-  {
-    "source": "combank",
-    "at": "2026-12-16T21:22:40.602Z",
-    "offers": 0,
-    "ms": 6526,
-    "ok": false,
-    "error": "403 Forbidden for https://www-combank-lk.translate.goog/rewards-promotions?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR"
-  },
-  {
-    "source": "hnb",
-    "at": "2026-12-16T21:22:40.602Z",
-    "offers": 1019,
-    "ms": 5893,
-    "ok": true
-  },
-  {
-    "source": "ndb",
-    "at": "2026-12-16T21:22:40.602Z",
-    "offers": 176,
-    "ms": 3802,
-    "ok": true
-  },
-  {
-    "source": "ntb",
-    "at": "2026-12-16T21:22:40.602Z",
-    "offers": 260,
-    "ms": 5503,
-    "ok": true
-  },
-  {
-    "source": "panasia",
-    "at": "2026-12-16T21:22:40.602Z",
-    "offers": 0,
-    "ms": 7255,
-    "ok": false,
-    "error": "panasia: lost 13 of 32 offers (41%), the limit is 35%"
-  },
-  {
-    "source": "peoples",
-    "at": "2026-12-16T21:22:40.602Z",
-    "offers": 0,
-    "ms": 8303,
-    "ok": false,
-    "error": "400 Bad Request for https://www-peoplesbank-lk.translate.goog/promotion-category/supermarkets/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html><html><head><script>window['ppConfig'] = {product"
-  },
-  {
-    "source": "sampath",
-    "at": "2026-12-16T21:22:40.602Z",
-    "offers": 0,
-    "ms": 7516,
-    "ok": false,
-    "error": "fetch failed"
-  },
-  {
-    "source": "seylan",
     "at": "2026-12-16T21:22:40.602Z",
     "offers": 0,
     "ms": 2466,
@@ -1500,6 +1417,89 @@
     "at": "2026-12-25T06:55:43.563Z",
     "offers": 24,
     "ms": 14277,
+    "ok": true
+  },
+  {
+    "source": "amana",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 103,
+    "ms": 3981,
+    "ok": true
+  },
+  {
+    "source": "boc",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 0,
+    "ms": 6448,
+    "ok": false,
+    "error": "boc: lost 52 of 87 offers (60%), the limit is 25%"
+  },
+  {
+    "source": "combank",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 0,
+    "ms": 8948,
+    "ok": false,
+    "error": "400 Bad Request for https://www-combank-lk.translate.goog/rewards-promotions?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html><html><head><script>window['ppConfig'] = {productName: 'a89246f01ef"
+  },
+  {
+    "source": "hnb",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 1019,
+    "ms": 6119,
+    "ok": true
+  },
+  {
+    "source": "ndb",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 147,
+    "ms": 3620,
+    "ok": true
+  },
+  {
+    "source": "ntb",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 198,
+    "ms": 5719,
+    "ok": true
+  },
+  {
+    "source": "panasia",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 0,
+    "ms": 3626,
+    "ok": false,
+    "error": "no offers"
+  },
+  {
+    "source": "peoples",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 0,
+    "ms": 40490,
+    "ok": false,
+    "error": "fetch failed"
+  },
+  {
+    "source": "sampath",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 0,
+    "ms": 4843,
+    "ok": false,
+    "error": "sampath: lost 85 of 120 offers (71%), the limit is 25%"
+  },
+  {
+    "source": "seylan",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 0,
+    "ms": 2876,
+    "ok": false,
+    "error": "no offers"
+  },
+  {
+    "source": "union",
+    "at": "2026-12-25T18:58:49.965Z",
+    "offers": 24,
+    "ms": 13383,
     "ok": true
   }
 ]
