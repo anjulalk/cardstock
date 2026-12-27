@@ -1,89 +1,6 @@
 [
   {
     "source": "seylan",
-    "at": "2026-12-17T18:03:02.147Z",
-    "offers": 0,
-    "ms": 2864,
-    "ok": false,
-    "error": "no offers"
-  },
-  {
-    "source": "union",
-    "at": "2026-12-17T18:03:02.147Z",
-    "offers": 24,
-    "ms": 12060,
-    "ok": true
-  },
-  {
-    "source": "amana",
-    "at": "2026-12-18T05:52:52.785Z",
-    "offers": 114,
-    "ms": 3910,
-    "ok": true
-  },
-  {
-    "source": "boc",
-    "at": "2026-12-18T05:52:52.785Z",
-    "offers": 0,
-    "ms": 7224,
-    "ok": false,
-    "error": "boc: lost 47 of 87 offers (54%), the limit is 25%"
-  },
-  {
-    "source": "combank",
-    "at": "2026-12-18T05:52:52.785Z",
-    "offers": 0,
-    "ms": 14088,
-    "ok": false,
-    "error": "403 Forbidden for https://www-combank-lk.translate.goog/rewards-promotions?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR"
-  },
-  {
-    "source": "hnb",
-    "at": "2026-12-18T05:52:52.785Z",
-    "offers": 1019,
-    "ms": 6623,
-    "ok": true
-  },
-  {
-    "source": "ndb",
-    "at": "2026-12-18T05:52:52.785Z",
-    "offers": 169,
-    "ms": 3587,
-    "ok": true
-  },
-  {
-    "source": "ntb",
-    "at": "2026-12-18T05:52:52.785Z",
-    "offers": 261,
-    "ms": 5610,
-    "ok": true
-  },
-  {
-    "source": "panasia",
-    "at": "2026-12-18T05:52:52.785Z",
-    "offers": 0,
-    "ms": 11090,
-    "ok": false,
-    "error": "panasia: lost 13 of 32 offers (41%), the limit is 35%"
-  },
-  {
-    "source": "peoples",
-    "at": "2026-12-18T05:52:52.785Z",
-    "offers": 0,
-    "ms": 13403,
-    "ok": false,
-    "error": "400 Bad Request for https://www-peoplesbank-lk.translate.goog/promotion-category/supermarkets/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html><html><head><script>window['ppConfig'] = {product"
-  },
-  {
-    "source": "sampath",
-    "at": "2026-12-18T05:52:52.785Z",
-    "offers": 0,
-    "ms": 1793,
-    "ok": false,
-    "error": "Unexpected token '<', \"<html>\n   \"... is not valid JSON"
-  },
-  {
-    "source": "seylan",
     "at": "2026-12-18T05:52:52.785Z",
     "offers": 0,
     "ms": 2641,
@@ -1499,6 +1416,88 @@
     "at": "2026-12-26T17:50:17.326Z",
     "offers": 24,
     "ms": 13197,
+    "ok": true
+  },
+  {
+    "source": "amana",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 103,
+    "ms": 4280,
+    "ok": true
+  },
+  {
+    "source": "boc",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 0,
+    "ms": 39069,
+    "ok": false,
+    "error": "fetch failed"
+  },
+  {
+    "source": "combank",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 0,
+    "ms": 10707,
+    "ok": false,
+    "error": "403 Forbidden for https://www-combank-lk.translate.goog/rewards-promotions?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR"
+  },
+  {
+    "source": "hnb",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 1019,
+    "ms": 5584,
+    "ok": true
+  },
+  {
+    "source": "ndb",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 145,
+    "ms": 3692,
+    "ok": true
+  },
+  {
+    "source": "ntb",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 190,
+    "ms": 5511,
+    "ok": true
+  },
+  {
+    "source": "panasia",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 0,
+    "ms": 3367,
+    "ok": false,
+    "error": "no offers"
+  },
+  {
+    "source": "peoples",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 279,
+    "ms": 120906,
+    "ok": true
+  },
+  {
+    "source": "sampath",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 0,
+    "ms": 4645,
+    "ok": false,
+    "error": "sampath: lost 85 of 120 offers (71%), the limit is 25%"
+  },
+  {
+    "source": "seylan",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 0,
+    "ms": 2926,
+    "ok": false,
+    "error": "no offers"
+  },
+  {
+    "source": "union",
+    "at": "2026-12-27T06:30:18.420Z",
+    "offers": 24,
+    "ms": 13979,
     "ok": true
   }
 ]
