@@ -1,89 +1,6 @@
 [
   {
     "source": "seylan",
-    "at": "2026-12-19T05:43:08.487Z",
-    "offers": 0,
-    "ms": 2843,
-    "ok": false,
-    "error": "no offers"
-  },
-  {
-    "source": "union",
-    "at": "2026-12-19T05:43:08.487Z",
-    "offers": 24,
-    "ms": 12676,
-    "ok": true
-  },
-  {
-    "source": "amana",
-    "at": "2026-12-19T17:16:03.368Z",
-    "offers": 114,
-    "ms": 4023,
-    "ok": true
-  },
-  {
-    "source": "boc",
-    "at": "2026-12-19T17:16:03.368Z",
-    "offers": 0,
-    "ms": 10842,
-    "ok": false,
-    "error": "boc: lost 47 of 87 offers (54%), the limit is 25%"
-  },
-  {
-    "source": "combank",
-    "at": "2026-12-19T17:16:03.368Z",
-    "offers": 0,
-    "ms": 5917,
-    "ok": false,
-    "error": "403 Forbidden for https://www-combank-lk.translate.goog/rewards-promotions?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR"
-  },
-  {
-    "source": "hnb",
-    "at": "2026-12-19T17:16:03.368Z",
-    "offers": 1019,
-    "ms": 6154,
-    "ok": true
-  },
-  {
-    "source": "ndb",
-    "at": "2026-12-19T17:16:03.368Z",
-    "offers": 169,
-    "ms": 3094,
-    "ok": true
-  },
-  {
-    "source": "ntb",
-    "at": "2026-12-19T17:16:03.368Z",
-    "offers": 256,
-    "ms": 5512,
-    "ok": true
-  },
-  {
-    "source": "panasia",
-    "at": "2026-12-19T17:16:03.368Z",
-    "offers": 0,
-    "ms": 7775,
-    "ok": false,
-    "error": "no offers"
-  },
-  {
-    "source": "peoples",
-    "at": "2026-12-19T17:16:03.368Z",
-    "offers": 0,
-    "ms": 17719,
-    "ok": false,
-    "error": "fetch failed"
-  },
-  {
-    "source": "sampath",
-    "at": "2026-12-19T17:16:03.368Z",
-    "offers": 0,
-    "ms": 4974,
-    "ok": false,
-    "error": "sampath: lost 81 of 120 offers (68%), the limit is 25%"
-  },
-  {
-    "source": "seylan",
     "at": "2026-12-19T17:16:03.368Z",
     "offers": 0,
     "ms": 2816,
@@ -1498,6 +1415,89 @@
     "at": "2026-12-28T07:23:53.651Z",
     "offers": 24,
     "ms": 57759,
+    "ok": true
+  },
+  {
+    "source": "amana",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 101,
+    "ms": 4508,
+    "ok": true
+  },
+  {
+    "source": "boc",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 0,
+    "ms": 8446,
+    "ok": false,
+    "error": "boc: lost 53 of 87 offers (61%), the limit is 25%"
+  },
+  {
+    "source": "combank",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 0,
+    "ms": 8400,
+    "ok": false,
+    "error": "400 Bad Request for https://www-combank-lk.translate.goog/rewards-promotions?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en :: <!DOCTYPE html><html><head><script>window['ppConfig'] = {productName: 'a89246f01ef"
+  },
+  {
+    "source": "hnb",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 1019,
+    "ms": 6193,
+    "ok": true
+  },
+  {
+    "source": "ndb",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 134,
+    "ms": 3680,
+    "ok": true
+  },
+  {
+    "source": "ntb",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 173,
+    "ms": 5239,
+    "ok": true
+  },
+  {
+    "source": "panasia",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 0,
+    "ms": 3171,
+    "ok": false,
+    "error": "no offers"
+  },
+  {
+    "source": "peoples",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 0,
+    "ms": 40491,
+    "ok": false,
+    "error": "fetch failed"
+  },
+  {
+    "source": "sampath",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 0,
+    "ms": 5028,
+    "ok": false,
+    "error": "sampath: lost 86 of 120 offers (72%), the limit is 25%"
+  },
+  {
+    "source": "seylan",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 0,
+    "ms": 4189,
+    "ok": false,
+    "error": "no offers"
+  },
+  {
+    "source": "union",
+    "at": "2026-12-28T22:57:25.335Z",
+    "offers": 24,
+    "ms": 16028,
     "ok": true
   }
 ]
